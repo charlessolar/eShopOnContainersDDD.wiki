@@ -1,6 +1,6 @@
 # Business Exceptions
 
-Business rules are defined in entity methods - such as this one defined in [Product.cs](src/Contexts/Catalog/Domain/Entities/Product/Product.cs#L69)
+Business rules are defined in entity methods - such as this one defined in [Product.cs](https://github.com/volak/eShopOnContainersDDD/blob/master/src/Contexts/Catalog/Domain/Entities/Product/Product.cs#L69)
 
 ```C#
 public void MarkReordered()
