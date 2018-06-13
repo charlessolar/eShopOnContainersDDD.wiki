@@ -1,4 +1,4 @@
-The events raised by entities are received on clients to update databases.  They are delivered via the NServiceBus pipeline so your event handlers will look the exact same as if you were publishing your events to a transport like RabbitMq.
+The events raised by entities are received on clients to update databases.  They are delivered via the NServiceBus pipeline so your event handlers will look the exact same as if you were publishing your events to a transport like RabbitMq.  This also frees your consumers to write to whichever back end database you want - as Aggregates.NET doesn't care about your storage only delivery.
 
 Here in  [Handler.cs](https://github.com/volak/eShopOnContainersDDD/blob/master/src/Contexts/Ordering/Applications/Elastic/Buyer/Handler.cs) we are projecting buyer-related events into an elastic index.
 
